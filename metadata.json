@@ -1,0 +1,7 @@
+{
+  "name": "GestAR",
+  "description": "Sistema integral de gestión escolar",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
